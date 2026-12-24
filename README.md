@@ -1,7 +1,7 @@
 
 # Library Management System in C++
 
-A console-based Library Management System developed as an academic OOP project at NED University, demonstrating the practical implementation of Object-Oriented Programming concepts.
+A console-based Library Management System developed as an academic OOP project, demonstrating the practical implementation of Object-Oriented Programming concepts.
 
 ## Features
 
@@ -77,6 +77,3 @@ On first launch, create an admin account to access the system.
 
 C++ | Visual Studio Code | Git | GitHub
 
-## Limitations
-
-Console-based academic application with basic authentication and known limitations in fine calculation and input validation.
