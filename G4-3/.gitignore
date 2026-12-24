@@ -1,0 +1,10 @@
+*.exe
+*.obj
+*.o
+*.pdf
+admins.txt
+members.txt
+transactions.txt
+resources.txt
+output/
+README.txt
